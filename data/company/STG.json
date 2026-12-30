@@ -1,0 +1,13 @@
+{
+  "ticker": "STG",
+  "fetchedAt": "2026-12-30T22:54:42.881238Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q4568104",
+    "name": "Scandinavian Tobacco Group",
+    "how": "listing",
+    "why": "another name ('Scandinavian Tobacco Group' for 'Sunlands Technology Group')"
+  }
+}

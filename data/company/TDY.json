@@ -1,0 +1,33 @@
+{
+  "ticker": "TDY",
+  "qid": "Q7696127",
+  "fetchedAt": "2026-12-30T22:55:13.395083Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001094285",
+  "name": "Teledyne Technologies",
+  "description": "American industrial company",
+  "website": "http://www.teledyne.com/",
+  "isin": "US8793601050",
+  "inception": "1960-01-01",
+  "employees": null,
+  "industry": "conglomerate",
+  "headquarters": "Thousand Oaks",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Henry Earl Singleton"
+    },
+    {
+      "name": "George Kozmetsky"
+    }
+  ],
+  "products": [
+    {
+      "name": "software"
+    }
+  ],
+  "countries": []
+}

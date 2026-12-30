@@ -1,0 +1,60 @@
+{
+  "ticker": "UI",
+  "qid": "Q7876533",
+  "fetchedAt": "2026-12-30T22:56:27.701187Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001511737",
+  "name": "Ubiquiti",
+  "description": "American technology company",
+  "website": "https://www.ui.com/",
+  "isin": "US90353W1036",
+  "inception": "2003-10-01",
+  "employees": 310,
+  "industry": "computer network",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Robert J. Pera"
+    }
+  ],
+  "products": [
+    {
+      "name": "VoIP phone"
+    },
+    {
+      "name": "security camera"
+    },
+    {
+      "name": "wireless access point"
+    },
+    {
+      "name": "wireless router"
+    },
+    {
+      "name": "customer-premises equipment"
+    },
+    {
+      "name": "video camera"
+    },
+    {
+      "name": "network bridge"
+    },
+    {
+      "name": "router"
+    },
+    {
+      "name": "network switch"
+    },
+    {
+      "name": "antenna"
+    },
+    {
+      "name": "electrical cable"
+    }
+  ],
+  "countries": []
+}

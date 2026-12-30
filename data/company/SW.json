@@ -1,0 +1,44 @@
+{
+  "ticker": "SW",
+  "qid": "Q1536176",
+  "fetchedAt": "2026-12-30T22:54:53.693277Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0002005951",
+  "name": "Smurfit Westrock Group",
+  "description": "packaging company",
+  "website": "http://www.smurfitkappa.com/",
+  "isin": "IE00B1RR8406",
+  "inception": "2005-01-01",
+  "employees": 42000,
+  "industry": "product packaging industry",
+  "headquarters": "Dublin",
+  "executives": [
+    {
+      "name": "Anthony Smurfit",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Irial Finan",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "Mexico"
+    },
+    {
+      "name": "Brazil"
+    },
+    {
+      "name": "Europe"
+    },
+    {
+      "name": "United States"
+    }
+  ]
+}

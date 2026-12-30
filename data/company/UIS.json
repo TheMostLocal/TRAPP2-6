@@ -1,0 +1,47 @@
+{
+  "ticker": "UIS",
+  "qid": "Q518016",
+  "fetchedAt": "2026-12-30T22:56:29.956443Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000746838",
+  "name": "Unisys",
+  "description": "American multinational technology, cloud application and infrastructure services and consulting corporation",
+  "website": "https://www.unisys.com/",
+  "isin": "US9092141087",
+  "inception": "1986-01-01",
+  "employees": null,
+  "industry": "consulting",
+  "headquarters": "Blue Bell",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "software"
+    },
+    {
+      "name": "artificial intelligence"
+    },
+    {
+      "name": "system integration"
+    },
+    {
+      "name": "infrastructure as a service"
+    },
+    {
+      "name": "analytics"
+    },
+    {
+      "name": "computer security"
+    },
+    {
+      "name": "enterprise computing"
+    },
+    {
+      "name": "business process management"
+    }
+  ],
+  "countries": []
+}

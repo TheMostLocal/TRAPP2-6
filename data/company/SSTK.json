@@ -1,0 +1,26 @@
+{
+  "ticker": "SSTK",
+  "qid": "Q3482689",
+  "fetchedAt": "2026-12-30T22:54:34.140866Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001549346",
+  "name": "Shutterstock",
+  "description": "American stock photography, stock footage, stock music, and editing tools provider",
+  "website": "http://www.shutterstock.com/",
+  "isin": "US8256901005",
+  "inception": "2003-01-01",
+  "employees": null,
+  "industry": "stock footage",
+  "headquarters": "Empire State Building",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Jon Oringer"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

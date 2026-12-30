@@ -1,0 +1,22 @@
+{
+  "ticker": "VNT",
+  "qid": "Q101209850",
+  "fetchedAt": "2026-12-30T22:57:09.534118Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001786842",
+  "name": "Vontier",
+  "description": "American information technology company",
+  "website": "https://www.vontier.com/",
+  "isin": "US9288811014",
+  "inception": "2020-09-04",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Raleigh",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

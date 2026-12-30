@@ -1,0 +1,26 @@
+{
+  "ticker": "SON",
+  "qid": "Q7562151",
+  "fetchedAt": "2026-12-30T22:54:22.678622Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000091767",
+  "name": "Sonoco",
+  "description": "United States-based international provider of diversified consumer packaging",
+  "website": "http://www.sonoco.com/",
+  "isin": "US8354951027",
+  "inception": "1899-01-01",
+  "employees": null,
+  "industry": "product packaging industry",
+  "headquarters": "Hartsville",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "James Lide Coker"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

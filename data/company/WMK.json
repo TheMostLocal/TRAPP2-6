@@ -1,0 +1,26 @@
+{
+  "ticker": "WMK",
+  "qid": "Q7980370",
+  "fetchedAt": "2026-12-30T22:57:41.430512Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000105418",
+  "name": "Weis Markets",
+  "description": "American food retailer",
+  "website": "https://www.weismarkets.com/",
+  "isin": "US9488491047",
+  "inception": "1912-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Sunbury",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

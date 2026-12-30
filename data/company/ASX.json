@@ -1,0 +1,13 @@
+{
+  "ticker": "ASX",
+  "fetchedAt": "2026-12-30T22:38:32.717458Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q732670",
+    "name": "Australian Securities Exchange",
+    "how": "listing",
+    "why": "another name ('Australian Securities Exchange' for 'ASE Technology Holding Co., Ltd.')"
+  }
+}

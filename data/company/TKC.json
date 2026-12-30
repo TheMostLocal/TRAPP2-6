@@ -1,0 +1,42 @@
+{
+  "ticker": "TKC",
+  "qid": "Q283852",
+  "fetchedAt": "2026-12-30T22:55:31.089914Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001071321",
+  "name": "Turkcell",
+  "description": "Turkish telecommunications company",
+  "website": "https://www.turkcell.com.tr/",
+  "isin": "US9001112047",
+  "inception": "1994-01-01",
+  "employees": 13901,
+  "industry": "mobile phone industry",
+  "headquarters": "Istanbul",
+  "executives": [
+    {
+      "name": "Murat Erkan",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Mehmet Emin Karamehmet"
+    }
+  ],
+  "products": [
+    {
+      "name": "mobile telephony"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Turkey"
+    },
+    {
+      "name": "Northern Cyprus"
+    }
+  ]
+}

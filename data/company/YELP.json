@@ -1,0 +1,34 @@
+{
+  "ticker": "YELP",
+  "qid": "Q2299611",
+  "fetchedAt": "2026-12-30T22:58:07.908856Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001345016",
+  "name": "Yelp",
+  "description": "American company directory service and online review forum",
+  "website": "https://www.yelp.com/",
+  "isin": "US9858171054",
+  "inception": "2004-01-01",
+  "employees": 4350,
+  "industry": "information technology",
+  "headquarters": "San Francisco",
+  "executives": [
+    {
+      "name": "Jeremy Stoppelman",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Russel Simmons"
+    },
+    {
+      "name": "Jeremy Stoppelman"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

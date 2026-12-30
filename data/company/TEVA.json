@@ -1,0 +1,35 @@
+{
+  "ticker": "TEVA",
+  "qid": "Q898750",
+  "fetchedAt": "2026-12-30T22:55:19.950897Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000818686",
+  "name": "Teva Pharmaceutical Industries Ltd.",
+  "description": "Israeli pharmaceutical company",
+  "website": "http://www.tevapharm.com/",
+  "isin": "IL0006290147",
+  "inception": "1901-01-01",
+  "employees": 42535,
+  "industry": "pharmaceutical industry",
+  "headquarters": "Ramat HaHayal",
+  "executives": [
+    {
+      "name": "Richard Francis",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "G\u00fcnther Friedl\u00e4nder"
+    }
+  ],
+  "products": [
+    {
+      "name": "generic drug"
+    }
+  ],
+  "countries": []
+}

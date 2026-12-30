@@ -1,0 +1,26 @@
+{
+  "ticker": "WEX",
+  "qid": "Q8038212",
+  "fetchedAt": "2026-12-30T22:57:24.902106Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001309108",
+  "name": "Wright Express",
+  "description": "provider of payment processing and information management services",
+  "website": "http://www.wexinc.com/",
+  "isin": "US96208T1043",
+  "inception": "1983-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "South Portland",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "fuel card"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,39 @@
+{
+  "ticker": "UAA",
+  "qid": "Q2031485",
+  "fetchedAt": "2026-12-30T22:56:20.550408Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001336917",
+  "name": "Under Armour",
+  "description": "American sports clothing and accessories company",
+  "website": "https://www.underarmour.com/",
+  "isin": "US9043111072",
+  "inception": "1996-01-01",
+  "employees": null,
+  "industry": "clothing industry",
+  "headquarters": "Baltimore",
+  "executives": [
+    {
+      "name": "Kevin Plank",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Kevin Plank"
+    }
+  ],
+  "products": [
+    {
+      "name": "Aasa"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

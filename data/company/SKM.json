@@ -1,0 +1,22 @@
+{
+  "ticker": "SKM",
+  "qid": "Q493145",
+  "fetchedAt": "2026-12-30T22:53:53.260182Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001015650",
+  "name": "SK Telecom",
+  "description": "South Korean telecommunications company",
+  "website": "https://www.sktelecom.com/",
+  "isin": "US78440P1084",
+  "inception": "1984-01-01",
+  "employees": 20955,
+  "industry": "mobile phone industry",
+  "headquarters": "Jung District",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,22 @@
+{
+  "ticker": "ZBH",
+  "qid": "Q203552",
+  "fetchedAt": "2026-12-30T22:58:24.855621Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001136869",
+  "name": "Zimmer Biomet Holdings",
+  "description": "medical device company",
+  "website": "http://www.zimmer.com/",
+  "isin": "US98956P1021",
+  "inception": "1927-01-01",
+  "employees": null,
+  "industry": "biomedical engineering",
+  "headquarters": "Warsaw",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

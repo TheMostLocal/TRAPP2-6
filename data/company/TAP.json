@@ -1,0 +1,26 @@
+{
+  "ticker": "TAP",
+  "qid": "Q3319685",
+  "fetchedAt": "2026-12-30T22:55:00.438653Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000024545",
+  "name": "Molson Coors Brewing Company",
+  "description": "North American brewing company encompassing Molson and Coors",
+  "website": "http://www.molsoncoors.com",
+  "isin": "US60871R2094",
+  "inception": "2005-01-01",
+  "employees": 5313,
+  "industry": "brewing industry",
+  "headquarters": "Montreal",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "beer"
+    }
+  ],
+  "countries": []
+}

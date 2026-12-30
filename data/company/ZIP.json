@@ -1,0 +1,30 @@
+{
+  "ticker": "ZIP",
+  "qid": "Q8072594",
+  "fetchedAt": "2026-12-30T22:58:36.406058Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001617553",
+  "name": "ZipRecruiter",
+  "description": "online employment marketplace connecting employers and job seekers through mobile and email services.",
+  "website": "https://www.ziprecruiter.com",
+  "isin": "US98980B1035",
+  "inception": "2010-01-01",
+  "employees": 1000,
+  "industry": "software industry",
+  "headquarters": "Santa Monica",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "software"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Canada"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "ticker": "VIV",
+  "qid": "Q20059505",
+  "fetchedAt": "2026-12-30T22:57:04.898288Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001066119",
+  "name": "Telef\u00f4nica Brasil",
+  "description": "Brazilian telecommunications company",
+  "website": "https://www.telefonica.com.br/",
+  "isin": "US87936R2058",
+  "inception": "1998-01-01",
+  "employees": 35000,
+  "industry": "telecommunications industry",
+  "headquarters": "S\u00e3o Paulo",
+  "executives": [
+    {
+      "name": "Christian Gebara",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "landline telephone"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Brazil"
+    }
+  ]
+}

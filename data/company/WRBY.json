@@ -1,0 +1,39 @@
+{
+  "ticker": "WRBY",
+  "qid": "Q7968882",
+  "fetchedAt": "2026-12-30T22:57:43.623209Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001504776",
+  "name": "Warby Parker",
+  "description": "American eyeglasses and contact lens retailer",
+  "website": "https://www.warbyparker.com/",
+  "isin": null,
+  "inception": "2010-01-01",
+  "employees": null,
+  "industry": "retail",
+  "headquarters": "New York",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "glasses"
+    },
+    {
+      "name": "sunglasses"
+    },
+    {
+      "name": "prescription glasses"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

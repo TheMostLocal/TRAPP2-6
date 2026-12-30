@@ -1,0 +1,34 @@
+{
+  "ticker": "XPEV",
+  "qid": "Q63035278",
+  "fetchedAt": "2026-12-30T22:57:56.178120Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001810997",
+  "name": "XPeng",
+  "description": "Chinese automobile manufacturer",
+  "website": "https://www.xpeng-auto.es/",
+  "isin": "NET000AXPEN7",
+  "inception": "2014-08-15",
+  "employees": 13550,
+  "industry": "automotive industry",
+  "headquarters": "Guangzhou",
+  "executives": [
+    {
+      "name": "He Xiaopeng",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Xia Heng"
+    },
+    {
+      "name": "He Xiaopeng"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

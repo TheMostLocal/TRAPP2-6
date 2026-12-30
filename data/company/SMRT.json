@@ -1,0 +1,13 @@
+{
+  "ticker": "SMRT",
+  "fetchedAt": "2026-12-30T22:54:05.822705Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q7606770",
+    "name": "Stein Mart",
+    "how": "listing",
+    "why": "another name ('Stein Mart' for 'SmartRent, Inc.')"
+  }
+}

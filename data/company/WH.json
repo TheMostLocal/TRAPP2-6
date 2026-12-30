@@ -1,0 +1,37 @@
+{
+  "ticker": "WH",
+  "qid": "Q8040120",
+  "fetchedAt": "2026-12-30T22:57:28.974864Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001722684",
+  "name": "Wyndham Hotels & Resorts",
+  "description": "hotel and resort chain",
+  "website": "https://www.wyndhamhotels.com",
+  "isin": "US98311A1051",
+  "inception": "2018-06-01",
+  "employees": null,
+  "industry": "hospitality industry",
+  "headquarters": "Parsippany-Troy Hills",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Trammell Crow"
+    }
+  ],
+  "products": [
+    {
+      "name": "franchising"
+    },
+    {
+      "name": "hotel"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

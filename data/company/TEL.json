@@ -1,0 +1,26 @@
+{
+  "ticker": "TEL",
+  "qid": "Q663452",
+  "fetchedAt": "2026-12-30T22:55:15.460151Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001385157",
+  "name": "TE Connectivity",
+  "description": "Swiss-domiciled technology company",
+  "website": "http://www.te.com/",
+  "isin": "CH0102993182",
+  "inception": "2007-01-01",
+  "employees": 83000,
+  "industry": "electronics",
+  "headquarters": "Schaffhausen",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "electronics"
+    }
+  ],
+  "countries": []
+}

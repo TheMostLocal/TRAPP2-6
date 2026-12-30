@@ -1,0 +1,13 @@
+{
+  "ticker": "TNL",
+  "fetchedAt": "2026-12-30T22:55:43.759864Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139353827",
+    "name": "Thanulux",
+    "how": "listing",
+    "why": "another name ('Thanulux' for 'Travel + Leisure Co.')"
+  }
+}

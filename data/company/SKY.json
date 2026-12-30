@@ -1,0 +1,13 @@
+{
+  "ticker": "SKY",
+  "fetchedAt": "2026-12-30T22:53:56.351100Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q139353526",
+    "name": "Sky Ict",
+    "how": "listing",
+    "why": "another name ('Sky Ict' for 'Champion Homes, Inc.')"
+  }
+}

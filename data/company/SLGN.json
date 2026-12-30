@@ -1,0 +1,22 @@
+{
+  "ticker": "SLGN",
+  "qid": "Q17080741",
+  "fetchedAt": "2026-12-30T22:54:00.608537Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000849869",
+  "name": "Silgan Holdings",
+  "description": "Connecticut-based American manufacturing company that produces consumer goods packaging",
+  "website": "http://www.silganholdings.com/",
+  "isin": "US8270481091",
+  "inception": "1987-01-01",
+  "employees": null,
+  "industry": "product packaging industry",
+  "headquarters": "Stamford",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

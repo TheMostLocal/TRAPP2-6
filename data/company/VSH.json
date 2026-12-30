@@ -1,0 +1,26 @@
+{
+  "ticker": "VSH",
+  "qid": "Q2528284",
+  "fetchedAt": "2026-12-30T22:57:14.109787Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000103730",
+  "name": "Vishay Intertechnology",
+  "description": "American semiconductor manufacturer",
+  "website": "http://www.vpgsensors.com",
+  "isin": "US9282981086",
+  "inception": "1962-01-01",
+  "employees": null,
+  "industry": "electronics",
+  "headquarters": "Malvern",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Felix Zandman"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

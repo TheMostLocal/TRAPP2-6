@@ -1,0 +1,30 @@
+{
+  "ticker": "VYX",
+  "qid": "Q524989",
+  "fetchedAt": "2026-12-30T22:57:22.661209Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000070866",
+  "name": "NCR Corporation",
+  "description": "American software, consulting and technology company",
+  "website": "https://www.ncrvoyix.com/",
+  "isin": "US62886E1082",
+  "inception": "1884-01-01",
+  "employees": 21500,
+  "industry": "information and communications technology",
+  "headquarters": "Atlanta",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "John Henry Patterson"
+    }
+  ],
+  "products": [
+    {
+      "name": "automated teller machine"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,47 @@
+{
+  "ticker": "SAP",
+  "qid": "Q552581",
+  "fetchedAt": "2026-12-30T22:53:31.090744Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001000184",
+  "name": "SAP",
+  "description": "German software producer",
+  "website": "https://www.sap.com/",
+  "isin": "DE0007164600",
+  "inception": "1972-04-01",
+  "employees": 106043,
+  "industry": "software industry",
+  "headquarters": "Walldorf",
+  "executives": [
+    {
+      "name": "Christian Klein",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Hasso Plattner"
+    },
+    {
+      "name": "Dietmar Hopp"
+    },
+    {
+      "name": "Hans-Werner Hector"
+    },
+    {
+      "name": "Claus Wellenreuther"
+    },
+    {
+      "name": "Klaus Tschira"
+    }
+  ],
+  "products": [
+    {
+      "name": "SAP ERP"
+    }
+  ],
+  "countries": []
+}

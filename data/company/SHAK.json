@@ -1,0 +1,34 @@
+{
+  "ticker": "SHAK",
+  "qid": "Q1058722",
+  "fetchedAt": "2026-12-30T22:53:48.157600Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001620533",
+  "name": "Shake Shack",
+  "description": "fast casual burger restaurant",
+  "website": "http://shakeshack.com",
+  "isin": "US8190471016",
+  "inception": "2004-01-01",
+  "employees": null,
+  "industry": "restaurant",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Danny Meyer"
+    }
+  ],
+  "products": [
+    {
+      "name": "hamburger"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "ticker": "VIA",
+  "qid": "Q25339988",
+  "fetchedAt": "2026-12-30T22:56:57.528865Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001603015",
+  "name": "Via",
+  "description": "American public transportation software and technology company",
+  "website": "http://www.ridewithvia.com",
+  "isin": "US92556W1045",
+  "inception": "2012-01-01",
+  "employees": null,
+  "industry": "Transport technologies",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Daniel Ramot"
+    }
+  ],
+  "products": [
+    {
+      "name": "software"
+    },
+    {
+      "name": "Transport technologies"
+    }
+  ],
+  "countries": []
+}

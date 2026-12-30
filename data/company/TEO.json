@@ -1,0 +1,22 @@
+{
+  "ticker": "TEO",
+  "qid": "Q1544312",
+  "fetchedAt": "2026-12-30T22:55:17.873169Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000932470",
+  "name": "Telecom Argentina",
+  "description": "Argentine telecommunications company",
+  "website": "https://www.telecom.com.ar/",
+  "isin": "ARP9028N1016",
+  "inception": "1990-01-01",
+  "employees": 22014,
+  "industry": "telecommunications industry",
+  "headquarters": "Buenos Aires",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

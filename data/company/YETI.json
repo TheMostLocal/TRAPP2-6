@@ -1,0 +1,30 @@
+{
+  "ticker": "YETI",
+  "qid": "Q22026369",
+  "fetchedAt": "2026-12-30T22:58:10.088722Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001670592",
+  "name": "YETI",
+  "description": "American manufacturer of outdoor lifestyle products",
+  "website": "https://www.yeti.com",
+  "isin": "US98585X1046",
+  "inception": "2006-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Austin",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "vacuum flask"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

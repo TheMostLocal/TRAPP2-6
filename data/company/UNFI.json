@@ -1,0 +1,36 @@
+{
+  "ticker": "UNFI",
+  "qid": "Q7888979",
+  "fetchedAt": "2026-12-30T22:56:34.528399Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001020859",
+  "name": "United Natural Foods",
+  "description": "American health and organic food wholesaler",
+  "website": "https://www.unfi.com/",
+  "isin": "US9111631035",
+  "inception": "1996-01-01",
+  "employees": null,
+  "industry": "consumer products distribution",
+  "headquarters": "Providence",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "natural food"
+    },
+    {
+      "name": "organic food"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

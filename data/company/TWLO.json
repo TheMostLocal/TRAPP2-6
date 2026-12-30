@@ -1,0 +1,26 @@
+{
+  "ticker": "TWLO",
+  "qid": "Q7858039",
+  "fetchedAt": "2026-12-30T22:56:14.462857Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001447669",
+  "name": "Twilio",
+  "description": "US technology company",
+  "website": "http://www.authy.com",
+  "isin": "US90138F1021",
+  "inception": "2008-01-01",
+  "employees": null,
+  "industry": "software development",
+  "headquarters": "San Francisco",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Jeff Lawson"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

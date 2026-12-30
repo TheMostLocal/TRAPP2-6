@@ -1,0 +1,26 @@
+{
+  "ticker": "TDC",
+  "qid": "Q430745",
+  "fetchedAt": "2026-12-30T22:55:08.850122Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000816761",
+  "name": "Teradata",
+  "description": "American software company",
+  "website": "https://www.teradata.com",
+  "isin": "US88076W1036",
+  "inception": "1979-01-01",
+  "employees": 8300,
+  "industry": null,
+  "headquarters": "San Diego",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "data warehouse"
+    }
+  ],
+  "countries": []
+}

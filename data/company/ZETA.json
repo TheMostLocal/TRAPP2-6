@@ -1,0 +1,26 @@
+{
+  "ticker": "ZETA",
+  "qid": "Q8069710",
+  "fetchedAt": "2026-12-30T22:58:29.246130Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001851003",
+  "name": "Q8069710",
+  "description": "marketing company",
+  "website": "https://zetaglobal.com/",
+  "isin": "US98956A1051",
+  "inception": "2008-01-01",
+  "employees": null,
+  "industry": "business software industry",
+  "headquarters": "New York",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "John Sculley"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

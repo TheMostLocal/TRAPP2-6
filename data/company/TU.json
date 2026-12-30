@@ -1,0 +1,36 @@
+{
+  "ticker": "TU",
+  "qid": "Q165858",
+  "fetchedAt": "2026-12-30T22:55:57.520282Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000868675",
+  "name": "Telus Communications",
+  "description": "Canadian telecommunications company",
+  "website": "https://www.telus.com/en/",
+  "isin": "CA87971M1032",
+  "inception": "1990-01-01",
+  "employees": 28000,
+  "industry": "mobile phone industry",
+  "headquarters": "Vancouver",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "5G"
+    },
+    {
+      "name": "LTE Advanced"
+    },
+    {
+      "name": "Evolved HSPA"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Canada"
+    }
+  ]
+}

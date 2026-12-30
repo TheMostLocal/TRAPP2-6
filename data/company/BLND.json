@@ -1,0 +1,13 @@
+{
+  "ticker": "BLND",
+  "fetchedAt": "2026-12-30T22:40:19.695005Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q919646",
+    "name": "British Land",
+    "how": "listing",
+    "why": "another name ('British Land' for 'Blend Labs, Inc.')"
+  }
+}

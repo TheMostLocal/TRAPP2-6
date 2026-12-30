@@ -1,0 +1,22 @@
+{
+  "ticker": "ZH",
+  "qid": "Q15898172",
+  "fetchedAt": "2026-12-30T22:58:34.230371Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001835724",
+  "name": "Zhihu",
+  "description": "Chinese question-and-answer website",
+  "website": "https://www.zhihu.com",
+  "isin": "US98955N1081",
+  "inception": "2011-01-26",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Haidian District",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

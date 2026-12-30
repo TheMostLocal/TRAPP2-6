@@ -1,0 +1,30 @@
+{
+  "generatedAt": "2026-12-28T21:36:39.689803Z",
+  "totalPeople": 2,
+  "totalTickers": 1,
+  "lastRangeFilter": "N-Z",
+  "thisRunPeople": 0,
+  "thisRunTickers": 0,
+  "index": [
+    {
+      "qid": "Q6254989",
+      "name": "John Rishton",
+      "slug": "john-rishton",
+      "tickers": [
+        "AD"
+      ],
+      "positionsCount": 0,
+      "employersCount": 0
+    },
+    {
+      "qid": "Q3081413",
+      "name": "Albert Heijn",
+      "slug": "albert-heijn",
+      "tickers": [
+        "AD"
+      ],
+      "positionsCount": 0,
+      "employersCount": 2
+    }
+  ]
+}

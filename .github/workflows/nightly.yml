@@ -1,0 +1,155 @@
+# ============================================================
+#  >>> DESTINATION: TheMostLocal/TRAPP2-6
+#  >>> FILE PATH:   .github/workflows/nightly.yml
+#  TRAPP2-6 (z378): technology, health care, consumer and media, split from TRAPP2-4. The same jobs, each a while after
+#  TRAPP2-4's so Yahoo / Wikidata / FRED aren't hit by two books at once.
+# ============================================================
+name: Nightly Full Refresh
+
+# TRAPP2 is the US-EQUITIES repo. This nightly does EQUITIES data only:
+#   quotes + fundamentals → 5-year price history.
+#
+# The macro/FRED pull, signal stack, regime classification, Markov transitions,
+# and ETF holdings have been REMOVED from here — those belong to the FX/global
+# repo (TRAPP2-1), which already runs the full macro → signals → regime →
+# transitions chain in its own nightly. Keeping them here was redundant work and
+# caused two repos to publish competing regime_current.json snapshots (the
+# "regime flips between refreshes" race). The app reads macro + regime from
+# TRAPP2-1 now, so this repo no longer needs to produce them.
+#
+# 00:30 UTC = 8:30 PM ET (EDT). Runs after US close, before pre-market data.
+
+# z189: queued on time by the session loop (TRAPP2-CORE pipeline/ontime.py) on trading-day evenings; this cron is
+# the backstop (GitHub starts it 6-7 h late) and stands down in the gate when the on-time run already happened.
+on:
+  schedule:
+  # z150: off GitHub's busy top / half of the hour, and 10 min after TRAPP2-2's same job (spreads the Yahoo load)
+    - cron: '37 1 * * *'       # 2137 EDT / 2037 EST - half an hour after TRAPP2-4's nightly
+  workflow_dispatch:
+
+concurrency:
+  group: trapp2-equities-nightly
+  cancel-in-progress: false
+
+env:
+  ARCHIVE_GONE: '1'                 # z373: this job's commit has data/archive/, so it may set a dropped ticker's files aside there
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read                 # z189: to see whether the on-time run already started
+    outputs:
+      run: ${{ steps.g.outputs.run }}
+    steps:
+      - id: g
+        name: Late-start check (z189)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RUN=true
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            S="${{ github.event.schedule }}"
+            UM=$(echo "$S" | awk '{print $1}'); UH=$(echo "$S" | awk '{print $2}')
+            # z189: TRAPP2-CORE's session loop (pipeline/ontime.py, trading-day evenings) queues this workflow at its slot -
+            # GitHub starts this account's crons 6-7 h late. A late scheduled start stands down when an on-time or manual run has
+            # started since the slot (one that failed or was cancelled doesn't count - then this late start is the retry).
+            # Can't tell -> run.
+            if [ "$RUN" = true ]; then
+              SLOT=$(date -u -d "$(date -u +%F) $(printf '%02d:%02d' "$((10#$UH))" "$((10#$UM))")" +%s); NOW=$(date -u +%s)
+              [ "$SLOT" -gt "$NOW" ] && SLOT=$(( SLOT - 86400 ))
+              SINCE=$(date -u -d "@$(( SLOT - 600 ))" +%Y-%m-%dT%H:%M:%SZ)
+              WF="${GITHUB_WORKFLOW_REF%@*}"; WF="${WF##*/}"
+              N=$(gh run list -R "$GITHUB_REPOSITORY" -w "$WF" -L 30 --json databaseId,event,createdAt,conclusion \
+                    --jq "[.[] | select(.event == \"workflow_dispatch\" and .createdAt >= \"$SINCE\" and .databaseId != $GITHUB_RUN_ID and .conclusion != \"failure\" and .conclusion != \"cancelled\" and .conclusion != \"timed_out\")] | length" 2>/dev/null || true)
+              echo "slot $(date -u -d "@$SLOT" +%H:%M) UTC · this start $(( (NOW - SLOT) / 60 )) min after it · on-time / manual runs since: ${N:-unknown}"
+              if [ -n "$N" ] && [ "$N" -gt 0 ] 2>/dev/null; then RUN=false; echo "already ran on time - this late start stands down"; fi
+            fi
+          fi
+          echo "run=${RUN}" >> "$GITHUB_OUTPUT"
+
+  refresh:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install core requirements (must succeed)
+        run: pip install requests pandas "yfinance>=0.2.50,<0.3"
+
+      - name: Fetch quotes + fundamentals (prices in bulk from Alpaca; profiles every 48-96 h, paced)
+        env:
+          FETCH_WORKERS: '6'
+          FETCH_BUDGET_MIN: '150'
+          INFO_CONCURRENCY: '3'                                # z181: Yahoo profile calls at once
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}          # z181: every price in a few requests (empty = Yahoo per ticker)
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+        run: python pipeline/fetch_data.py
+
+      # HUMAN CORRECTIONS OUTRANK PULLED DATA. Applies active XTRAPP overrides to
+      # data/master.json right after the pull - before signals, regime, the tape,
+      # and every cross-repo reader (bot, research, Supabase). master.csv stays
+      # pure-pulled; the app layers the same corrections itself. Never blocks.
+      - name: Apply human corrections (XTRAPP)
+        env:
+          PRIVATE_READ_TOKEN: ${{ secrets.PRIVATE_READ_TOKEN }}   # z239: XTRAPP is key-only (read through the API once private)
+        run: python pipeline/human_corrections.py master
+        continue-on-error: true
+
+      - name: Top up price history (incremental — appends latest settled day only)
+        # History backfill (full 20 years) is owned by history-20y.yml, which runs
+        # daily in 4 batches. Here we only append the newest settled day to tickers
+        # already current, so nightly stays fast and never triggers a full refetch.
+        # --max-age-days 1 = skip any ticker whose history already ends yesterday.
+        run: python pipeline/fetch_history.py --max-age-days 1
+
+      # NOTE (removed — now in TRAPP2-1, the FX/global repo):
+      #   - Fetch FRED macro series      (pipeline/fetch_macro.py)
+      #   - Compute signals              (pipeline/compute_signals.py)
+      #   - Classify regime + snapshot   (pipeline/classify_regime.py)
+      #   - Compute Markov transitions   (pipeline/compute_transitions.py)
+      #   - Fetch ETF holdings           (pipeline/fetch_etf_holdings.py)
+      # Company facts + leadership run on their own clocks (company-facts.yml,
+      # leadership*.yml). This nightly is now purely equities market data.
+
+      - name: Commit & push (nightly scope only)
+        run: |
+          git config pack.usePathWalk true    # z379: a changed file is stored as its change, not whole
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # SCOPED to what this job writes (quotes, profile cache, history top-up).
+          # The old blanket `git add -A data/` + `checkout --ours -- data/` could
+          # overwrite sibling workflows' files on a push conflict.
+          OWN="data/master.csv data/master.json data/.profile_cache.json data/history/ data/history_manifest.json data/unpriced.json data/archive/"   # z181: + unpriced.json
+          for p in $OWN; do git add -A "$p" 2>/dev/null || true; done
+          if git diff --staged --quiet; then
+            echo "No nightly changes to commit"
+          else
+            git commit -m "Nightly equities refresh $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            # Park anything this job did NOT stage (e.g. data/.profile_cache.json),
+            # so a retry merge is never blocked by stray working-tree edits.
+            git stash push --include-untracked -q -m leftovers 2>/dev/null || true
+            # Generated data - on conflict with a parallel run, OURS wins for OUR files.
+            for i in 1 2 3 4 5; do
+              if git push; then echo "Push succeeded on attempt $i"; break; fi
+              echo "Push attempt $i failed - merging remote with OURS winning conflicts"
+              git fetch origin
+              git merge -X ours origin/${{ github.ref_name }} --no-edit 2>/dev/null || true
+              if [ -f .git/MERGE_HEAD ] || [ -d .git/rebase-merge ]; then
+                for p in $OWN; do git checkout --ours -- "$p" 2>/dev/null || true; git add -A "$p" 2>/dev/null || true; done
+                git commit --no-edit 2>/dev/null || true
+              fi
+              sleep $((i * 2))
+            done
+          fi

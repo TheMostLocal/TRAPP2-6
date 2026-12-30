@@ -1,0 +1,26 @@
+{
+  "ticker": "VIPS",
+  "qid": "Q19854317",
+  "fetchedAt": "2026-12-30T22:57:02.674850Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001529192",
+  "name": "Vipshop",
+  "description": "Chinese company",
+  "website": "https://www.vip.com/",
+  "isin": "US92763W1036",
+  "inception": "2008-12-01",
+  "employees": null,
+  "industry": "e-commerce",
+  "headquarters": "Guangzhou",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "mainland China"
+    }
+  ]
+}

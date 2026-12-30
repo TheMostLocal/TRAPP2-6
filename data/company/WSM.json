@@ -1,0 +1,38 @@
+{
+  "ticker": "WSM",
+  "qid": "Q2581220",
+  "fetchedAt": "2026-12-30T22:57:45.824964Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000719955",
+  "name": "Williams-Sonoma, Inc.",
+  "description": "American kitchenware and home furnishings retailer",
+  "website": "http://www.williams-sonomainc.com",
+  "isin": "US9699041011",
+  "inception": "1983-07-01",
+  "employees": null,
+  "industry": "home furnishing",
+  "headquarters": "San Francisco",
+  "executives": [
+    {
+      "name": "Laura J. Alber",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Chuck Williams"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

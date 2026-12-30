@@ -1,0 +1,26 @@
+{
+  "ticker": "VPG",
+  "qid": "Q120007567",
+  "fetchedAt": "2026-12-30T22:57:11.919162Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001487952",
+  "name": "Vishay Precision Group",
+  "description": "Sensor manufacturing company",
+  "website": null,
+  "isin": null,
+  "inception": null,
+  "employees": null,
+  "industry": "electronics",
+  "headquarters": null,
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "sensor"
+    }
+  ],
+  "countries": []
+}

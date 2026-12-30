@@ -1,0 +1,26 @@
+{
+  "ticker": "VEEV",
+  "qid": "Q24204493",
+  "fetchedAt": "2026-12-30T22:56:52.433170Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001393052",
+  "name": "Veeva Systems",
+  "description": "cloud computing company",
+  "website": "https://www.veeva.com/",
+  "isin": "US9224751084",
+  "inception": "2007-01-01",
+  "employees": null,
+  "industry": "software industry",
+  "headquarters": "Pleasanton",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Peter Gassner"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

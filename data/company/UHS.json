@@ -1,0 +1,26 @@
+{
+  "ticker": "UHS",
+  "qid": "Q7893967",
+  "fetchedAt": "2026-12-30T22:56:25.571346Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000352915",
+  "name": "Universal Health Services",
+  "description": "American hospital management company",
+  "website": "http://www.uhsinc.com/",
+  "isin": "US9139031002",
+  "inception": "1978-09-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "King of Prussia",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

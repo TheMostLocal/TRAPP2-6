@@ -1,0 +1,33 @@
+{
+  "ticker": "TIMB",
+  "qid": "Q2079243",
+  "fetchedAt": "2026-12-30T22:55:28.789093Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001826168",
+  "name": "TIM Brasil",
+  "description": "Brazilian telecommunications company",
+  "website": "https://www.tim.com.br/",
+  "isin": "BRTIMSACNOR5",
+  "inception": "1995-07-15",
+  "employees": 9337,
+  "industry": "telecommunications industry",
+  "headquarters": "Rio de Janeiro",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "TIM Group"
+    }
+  ],
+  "products": [
+    {
+      "name": "mobile telephony"
+    },
+    {
+      "name": "landline telephone"
+    }
+  ],
+  "countries": []
+}

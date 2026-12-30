@@ -1,0 +1,35 @@
+{
+  "ticker": "TV",
+  "qid": "Q47099",
+  "fetchedAt": "2026-12-30T22:56:12.411312Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000912892",
+  "name": "Grupo Televisa",
+  "description": "Mexican entertainment and media conglomerate",
+  "website": "http://www.televisa.com/",
+  "isin": "MXP4987V1378",
+  "inception": "1973-01-08",
+  "employees": 24362,
+  "industry": "film industry",
+  "headquarters": "Mexico City",
+  "executives": [
+    {
+      "name": "Alfonso de Angoitia",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Emilio Azc\u00e1rraga Milmo"
+    }
+  ],
+  "products": [
+    {
+      "name": "television"
+    }
+  ],
+  "countries": []
+}

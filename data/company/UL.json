@@ -1,0 +1,59 @@
+{
+  "ticker": "UL",
+  "qid": "Q157062",
+  "fetchedAt": "2026-12-30T22:56:32.383398Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000217410",
+  "name": "Unilever",
+  "description": "British multinational consumer goods company",
+  "website": "https://unilever.com",
+  "isin": "GB00B10RZP78",
+  "inception": "1929-09-02",
+  "employees": 148000,
+  "industry": "dairy industry",
+  "headquarters": "London",
+  "executives": [
+    {
+      "name": "Fernando Fern\u00e1ndez",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "James Darcy Lever"
+    },
+    {
+      "name": "William Lever, 1st Viscount Leverhulme"
+    },
+    {
+      "name": "Samuel van den Bergh"
+    }
+  ],
+  "products": [
+    {
+      "name": "food product"
+    },
+    {
+      "name": "laundry detergent"
+    },
+    {
+      "name": "fast-moving consumer goods"
+    },
+    {
+      "name": "eating"
+    },
+    {
+      "name": "perfumery"
+    },
+    {
+      "name": "cleaning product"
+    },
+    {
+      "name": "cosmetics"
+    }
+  ],
+  "countries": []
+}

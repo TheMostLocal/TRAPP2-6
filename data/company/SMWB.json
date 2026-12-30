@@ -1,0 +1,31 @@
+{
+  "ticker": "SMWB",
+  "qid": "Q17538813",
+  "fetchedAt": "2026-12-30T22:54:08.072496Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001842731",
+  "name": "Similarweb",
+  "description": "provider of website rankings and analytics",
+  "website": "https://www.similarweb.com/",
+  "isin": "USM841371042",
+  "inception": "2007-01-01",
+  "employees": 1017,
+  "industry": "information technology",
+  "headquarters": "Givatayim",
+  "executives": [
+    {
+      "name": "Or Offer",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Or Offer"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

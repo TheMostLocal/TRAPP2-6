@@ -1,0 +1,38 @@
+{
+  "ticker": "WHR",
+  "qid": "Q1471346",
+  "fetchedAt": "2026-12-30T22:57:31.034337Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000106640",
+  "name": "Q1471346",
+  "description": "American multinational manufacturer and marketer of home appliances",
+  "website": "https://www.whirlpoolcorp.com/",
+  "isin": "US9633201069",
+  "inception": "1911-11-11",
+  "employees": null,
+  "industry": "home appliance industry",
+  "headquarters": "Benton Harbor",
+  "executives": [
+    {
+      "name": "Marc Bitzer",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Louis Upton"
+    },
+    {
+      "name": "Frederick Upton"
+    }
+  ],
+  "products": [
+    {
+      "name": "home appliance"
+    }
+  ],
+  "countries": []
+}

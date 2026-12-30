@@ -1,0 +1,27 @@
+{
+  "ticker": "YUMC",
+  "qid": "Q30645592",
+  "fetchedAt": "2026-12-30T22:58:22.799847Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001673358",
+  "name": "Yum China",
+  "description": "Chinese fast-food restaurant chain",
+  "website": "http://www.yumchina.com",
+  "isin": "US98850P1093",
+  "inception": "2016-01-01",
+  "employees": 420000,
+  "industry": "fast food",
+  "headquarters": "Plano",
+  "executives": [
+    {
+      "name": "Muktesh Pant",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

@@ -1,0 +1,27 @@
+{
+  "ticker": "TLK",
+  "qid": "Q2305438",
+  "fetchedAt": "2026-12-30T22:55:35.410664Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001001807",
+  "name": "Telkom Indonesia",
+  "description": "state owned telecommunication company in Indonesia",
+  "website": "https://www.telkom.co.id/sites",
+  "isin": "ID1000129000",
+  "inception": "1884-01-01",
+  "employees": null,
+  "industry": "infrastructure industry",
+  "headquarters": "Bandung",
+  "executives": [
+    {
+      "name": "Alex Sinaga",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

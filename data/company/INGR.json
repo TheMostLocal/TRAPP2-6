@@ -1,0 +1,29 @@
+{
+  "ticker": "INGR",
+  "qid": "Q8273105",
+  "fetchedAt": "2026-12-30T22:47:39.655090Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001046257",
+  "name": "Ingredion",
+  "description": "American ingredient manufacturer",
+  "website": "http://www.ingredion.com",
+  "isin": "US4571871023",
+  "inception": "1906-01-01",
+  "employees": null,
+  "industry": "pulp and paper industry",
+  "headquarters": "Westchester",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "starch"
+    },
+    {
+      "name": "non-nutritive sweetener"
+    }
+  ],
+  "countries": []
+}

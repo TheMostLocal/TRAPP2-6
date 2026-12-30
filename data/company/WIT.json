@@ -1,0 +1,31 @@
+{
+  "ticker": "WIT",
+  "qid": "Q1364176",
+  "fetchedAt": "2026-12-30T22:57:33.188352Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001123799",
+  "name": "Wipro",
+  "description": "Indian information technology services corporation headquartered in Bengaluru, India",
+  "website": "https://www.wipro.com/",
+  "isin": "INE075A01022",
+  "inception": "1945-12-29",
+  "employees": null,
+  "industry": "information technology consulting",
+  "headquarters": "Bengaluru",
+  "executives": [
+    {
+      "name": "Abidali Neemuchwala",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Azim Premji"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

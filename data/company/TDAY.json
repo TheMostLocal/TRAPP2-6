@@ -1,0 +1,30 @@
+{
+  "ticker": "TDAY",
+  "qid": "Q1345971",
+  "fetchedAt": "2026-12-30T22:55:06.809299Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001579684",
+  "name": "USA Today Co.",
+  "description": "United States newspaper company",
+  "website": "https://www.usatodayco.com/",
+  "isin": "US36473H1041",
+  "inception": "1906-10-06",
+  "employees": 11202,
+  "industry": "mass media",
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Frank Gannett"
+    }
+  ],
+  "products": [
+    {
+      "name": "newspaper"
+    }
+  ],
+  "countries": []
+}

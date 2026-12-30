@@ -1,0 +1,26 @@
+{
+  "ticker": "TAK",
+  "qid": "Q899133",
+  "fetchedAt": "2026-12-30T22:54:56.058229Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001395064",
+  "name": "Takeda Pharmaceutical Company",
+  "description": "Japanese pharmaceutical company",
+  "website": "http://www.takeda.co.jp/",
+  "isin": "JP3463000004",
+  "inception": "1781-08-01",
+  "employees": null,
+  "industry": "pharmaceutical industry",
+  "headquarters": "Ch\u016b\u014d-ku",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Takeda Ch\u014dbei I"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

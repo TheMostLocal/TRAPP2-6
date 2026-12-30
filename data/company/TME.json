@@ -1,0 +1,29 @@
+{
+  "ticker": "TME",
+  "qid": "Q56011958",
+  "fetchedAt": "2026-12-30T22:55:39.903938Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001744676",
+  "name": "Tencent Music",
+  "description": "Chinese music distribution company",
+  "website": "https://www.tencentmusic.com/",
+  "isin": "US88034P1093",
+  "inception": "2016-07-01",
+  "employees": null,
+  "industry": "entertainment industry",
+  "headquarters": "Shenzhen",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "QQ Music"
+    },
+    {
+      "name": "KuGou"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "WWW",
+  "qid": "Q8030548",
+  "fetchedAt": "2026-12-30T22:57:50.072771Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000110471",
+  "name": "Wolverine World Wide",
+  "description": "American footwear manufacturer",
+  "website": "http://www.wolverineworldwide.com/",
+  "isin": "US9780971035",
+  "inception": "1883-01-01",
+  "employees": null,
+  "industry": "textile industry",
+  "headquarters": "Rockford",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "footwear"
+    }
+  ],
+  "countries": []
+}

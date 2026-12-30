@@ -1,0 +1,35 @@
+{
+  "ticker": "TDS",
+  "qid": "Q7696488",
+  "fetchedAt": "2026-12-30T22:55:11.336006Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001051512",
+  "name": "Telephone and Data Systems",
+  "description": "American telecommunications company",
+  "website": "http://www.tdsinc.com/",
+  "isin": null,
+  "inception": "1969-01-01",
+  "employees": null,
+  "industry": "telecommunications",
+  "headquarters": "Chicago",
+  "executives": [
+    {
+      "name": "LeRoy T. Carlson, Jr.",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "LeRoy T. Carlson",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "LeRoy T. Carlson"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

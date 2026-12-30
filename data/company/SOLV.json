@@ -1,0 +1,41 @@
+{
+  "ticker": "SOLV",
+  "qid": "Q124795355",
+  "fetchedAt": "2026-12-30T22:54:20.219907Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001964738",
+  "name": "Solventum",
+  "description": "American health care company spun off from 3M in 2024",
+  "website": "https://www.solventum.com",
+  "isin": "US83444M1018",
+  "inception": "2024-04-01",
+  "employees": 20000,
+  "industry": "health care",
+  "headquarters": "Eagan",
+  "executives": [
+    {
+      "name": "Carrie Cox",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "medical device"
+    },
+    {
+      "name": "medical software"
+    },
+    {
+      "name": "dental material"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

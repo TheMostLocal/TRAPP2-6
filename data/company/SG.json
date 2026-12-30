@@ -1,0 +1,40 @@
+{
+  "ticker": "SG",
+  "qid": "Q18636413",
+  "fetchedAt": "2026-12-30T22:53:40.857851Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001477815",
+  "name": "Sweetgreen",
+  "description": "eco-chic salad chain",
+  "website": "http://sweetgreen.com/",
+  "isin": "US87043Q1085",
+  "inception": "2007-01-01",
+  "employees": null,
+  "industry": "restaurant industry",
+  "headquarters": "Culver City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Nicolas Jammet"
+    },
+    {
+      "name": "Jonathan Neman"
+    },
+    {
+      "name": "Nathaniel Ru"
+    }
+  ],
+  "products": [
+    {
+      "name": "salad"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

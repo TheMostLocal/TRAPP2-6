@@ -1,0 +1,33 @@
+{
+  "ticker": "TR",
+  "qid": "Q7824332",
+  "fetchedAt": "2026-12-30T22:55:50.068123Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000098677",
+  "name": "Tootsie Roll Industries",
+  "description": "candy company",
+  "website": "http://www.tootsie.com/",
+  "isin": "US8905161076",
+  "inception": "1896-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Chicago",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Leo Hirschfield"
+    }
+  ],
+  "products": [
+    {
+      "name": "confectionery"
+    },
+    {
+      "name": "candy"
+    }
+  ],
+  "countries": []
+}

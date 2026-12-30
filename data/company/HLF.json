@@ -1,0 +1,30 @@
+{
+  "ticker": "HLF",
+  "qid": "Q572948",
+  "fetchedAt": "2026-12-30T22:46:41.754739Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001180262",
+  "name": "Herbalife",
+  "description": "American based multi-level marketing company",
+  "website": "https://herbalife.com",
+  "isin": "KYG4412G1010",
+  "inception": "1980-02-01",
+  "employees": 4500,
+  "industry": "food industry",
+  "headquarters": "California",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Mark R. Hughes"
+    }
+  ],
+  "products": [
+    {
+      "name": "dietary supplement"
+    }
+  ],
+  "countries": []
+}

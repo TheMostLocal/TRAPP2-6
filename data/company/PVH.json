@@ -1,0 +1,31 @@
+{
+  "ticker": "PVH",
+  "qid": "Q1132272",
+  "fetchedAt": "2026-12-30T22:52:37.332316Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000078239",
+  "name": "PVH Corp.",
+  "description": "American clothing company",
+  "website": "https://www.pvh.com/",
+  "isin": "US6936561009",
+  "inception": "1881-01-01",
+  "employees": null,
+  "industry": "fashion",
+  "headquarters": "New York City",
+  "executives": [
+    {
+      "name": "Stefan Larsson",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "clothing"
+    }
+  ],
+  "countries": []
+}

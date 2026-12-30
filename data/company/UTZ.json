@@ -1,0 +1,26 @@
+{
+  "ticker": "UTZ",
+  "qid": "Q7903503",
+  "fetchedAt": "2026-12-30T22:56:45.928980Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001739566",
+  "name": "Utz Brands",
+  "description": "American snack food brand potato chips",
+  "website": "http://www.utzsnacks.com/",
+  "isin": null,
+  "inception": "1921-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Hanover",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "snack"
+    }
+  ],
+  "countries": []
+}

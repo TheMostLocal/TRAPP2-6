@@ -1,0 +1,35 @@
+{
+  "ticker": "SNN",
+  "qid": "Q502509",
+  "fetchedAt": "2026-12-30T22:54:15.807708Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000845982",
+  "name": "Smith & Nephew",
+  "description": "a company producing medical equipment",
+  "website": "http://www.smith-nephew.com",
+  "isin": "GB0009223206",
+  "inception": "1856-01-01",
+  "employees": 11000,
+  "industry": "medical technology industry",
+  "headquarters": "London",
+  "executives": [
+    {
+      "name": "Roland Diggelmann",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Roberto Quarta",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "medical device"
+    }
+  ],
+  "countries": []
+}

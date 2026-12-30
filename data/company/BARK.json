@@ -1,0 +1,60 @@
+{
+  "ticker": "BARK",
+  "qid": "Q22080310",
+  "fetchedAt": "2026-12-30T22:39:19.804085Z",
+  "source": "wikidata",
+  "matchedBy": "search",
+  "officers": "current",
+  "cik": "0001819574",
+  "name": "Bark",
+  "description": "online marketplace for local services",
+  "website": "https://www.bark.com",
+  "isin": null,
+  "inception": "2014-11-01",
+  "employees": null,
+  "industry": "online marketplace",
+  "headquarters": "London",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Kai Feller"
+    },
+    {
+      "name": "Andrew Michael"
+    }
+  ],
+  "products": [],
+  "countries": [
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "New Zealand"
+    },
+    {
+      "name": "France"
+    },
+    {
+      "name": "Australia"
+    },
+    {
+      "name": "South Africa"
+    },
+    {
+      "name": "Singapore"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "Germany"
+    },
+    {
+      "name": "Republic of Ireland"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

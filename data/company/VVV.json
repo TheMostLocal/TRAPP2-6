@@ -1,0 +1,29 @@
+{
+  "ticker": "VVV",
+  "qid": "Q16531742",
+  "fetchedAt": "2026-12-30T22:57:20.471179Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001674910",
+  "name": "Valvoline",
+  "description": "American company of lubricants and additives",
+  "website": "https://www.valvoline.com/",
+  "isin": "US92047W1018",
+  "inception": "1866-09-06",
+  "employees": null,
+  "industry": "automotive services industry",
+  "headquarters": "Lexington",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "additive"
+    },
+    {
+      "name": "motor oil"
+    }
+  ],
+  "countries": []
+}

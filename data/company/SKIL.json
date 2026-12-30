@@ -1,0 +1,32 @@
+{
+  "ticker": "SKIL",
+  "qid": "Q20136005",
+  "fetchedAt": "2026-12-30T22:53:51.206660Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001774675",
+  "name": "Skillsoft",
+  "description": "educational technology company",
+  "website": "http://www.skillsoft.com",
+  "isin": null,
+  "inception": "1989-08-08",
+  "employees": 2400,
+  "industry": "software industry",
+  "headquarters": "Clonskeagh",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "educational technology"
+    },
+    {
+      "name": "learning management system"
+    },
+    {
+      "name": "content"
+    }
+  ],
+  "countries": []
+}

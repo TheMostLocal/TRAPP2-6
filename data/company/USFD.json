@@ -1,0 +1,27 @@
+{
+  "ticker": "USFD",
+  "qid": "Q106239594",
+  "fetchedAt": "2026-12-30T22:56:36.579054Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001665918",
+  "name": "US Foods Holding Corp.",
+  "description": "food companies and a foodservice distributor",
+  "website": null,
+  "isin": null,
+  "inception": null,
+  "employees": null,
+  "industry": "food industry",
+  "headquarters": null,
+  "executives": [
+    {
+      "name": "Dave Flitman",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

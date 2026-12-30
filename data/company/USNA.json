@@ -1,0 +1,45 @@
+{
+  "ticker": "USNA",
+  "qid": "Q2502355",
+  "fetchedAt": "2026-12-30T22:56:38.662252Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000896264",
+  "name": "USANA Health Sciences",
+  "description": "American direct sales company",
+  "website": "https://www.usana.com/",
+  "isin": null,
+  "inception": "1992-01-01",
+  "employees": 1570,
+  "industry": "cosmetics industry",
+  "headquarters": "Salt Lake City",
+  "executives": [
+    {
+      "name": "Kevin Guest",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Myron W. Wentz"
+    }
+  ],
+  "products": [
+    {
+      "name": "personal care product"
+    },
+    {
+      "name": "dietary supplement"
+    },
+    {
+      "name": "protein bar"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

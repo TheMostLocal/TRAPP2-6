@@ -1,0 +1,26 @@
+{
+  "ticker": "TLYS",
+  "qid": "Q7802889",
+  "fetchedAt": "2026-12-30T22:55:37.469834Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001524025",
+  "name": "Tillys",
+  "description": "American retail clothing company",
+  "website": "http://www.tillys.com",
+  "isin": null,
+  "inception": "1982-01-01",
+  "employees": null,
+  "industry": "retail",
+  "headquarters": "Irvine",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

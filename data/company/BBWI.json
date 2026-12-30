@@ -1,0 +1,46 @@
+{
+  "ticker": "BBWI",
+  "qid": "Q810773",
+  "fetchedAt": "2026-12-30T22:39:28.246306Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000701985",
+  "name": "Bath & Body Works",
+  "description": "American retailer under the L Brands (formerly Limited Brands) umbrella, along with Victoria's Secret",
+  "website": "https://www.bathandbodyworks.com",
+  "isin": "US0708301041",
+  "inception": "1990-01-01",
+  "employees": null,
+  "industry": "perfumes industry",
+  "headquarters": "Panama City",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Les Wexner"
+    }
+  ],
+  "products": [
+    {
+      "name": "candle"
+    },
+    {
+      "name": "lotion"
+    },
+    {
+      "name": "hand sanitizer"
+    },
+    {
+      "name": "perfume"
+    },
+    {
+      "name": "soap"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

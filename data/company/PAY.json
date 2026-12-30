@@ -1,0 +1,13 @@
+{
+  "ticker": "PAY",
+  "fetchedAt": "2026-12-30T22:51:41.514882Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q2912154",
+    "name": "VeriFone",
+    "how": "listing",
+    "why": "another name ('VeriFone' for 'Paymentus Holdings, Inc.')"
+  }
+}

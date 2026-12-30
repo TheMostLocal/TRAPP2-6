@@ -1,0 +1,30 @@
+{
+  "ticker": "WLYB",
+  "qid": "Q1479654",
+  "fetchedAt": "2026-12-30T22:57:39.383117Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000107140",
+  "name": "Wiley",
+  "description": "American multinational publishing company",
+  "website": "https://www.wiley.com/",
+  "isin": "US9682232064",
+  "inception": "1807-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Hoboken",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Charles Wiley"
+    }
+  ],
+  "products": [
+    {
+      "name": "software"
+    }
+  ],
+  "countries": []
+}

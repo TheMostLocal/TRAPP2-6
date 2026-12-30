@@ -1,0 +1,22 @@
+{
+  "ticker": "WK",
+  "qid": "Q18156998",
+  "fetchedAt": "2026-12-30T22:57:35.230188Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001445305",
+  "name": "Workiva",
+  "description": "American software company",
+  "website": "http://www.workiva.com",
+  "isin": "US98139A1051",
+  "inception": "2008-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Ames",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

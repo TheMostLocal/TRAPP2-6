@@ -1,0 +1,53 @@
+{
+  "ticker": "KT",
+  "qid": "Q485908",
+  "fetchedAt": "2026-12-30T22:48:17.613773Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000892450",
+  "name": "KT Corporation",
+  "description": "South Korean telecommunication service provider",
+  "website": "http://www.kt.com/eng/",
+  "isin": "KR7030200000",
+  "inception": "1981-01-01",
+  "employees": null,
+  "industry": "mobile phone industry",
+  "headquarters": "Seongnam",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "internet services technology"
+    },
+    {
+      "name": "entertainment"
+    },
+    {
+      "name": "real property"
+    },
+    {
+      "name": "digital television"
+    },
+    {
+      "name": "credit card"
+    },
+    {
+      "name": "telephone"
+    },
+    {
+      "name": "infrastructure"
+    },
+    {
+      "name": "education"
+    },
+    {
+      "name": "sport"
+    },
+    {
+      "name": "software"
+    }
+  ],
+  "countries": []
+}

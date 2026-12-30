@@ -1,0 +1,35 @@
+{
+  "ticker": "WGO",
+  "qid": "Q8025558",
+  "fetchedAt": "2026-12-30T22:57:26.921225Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000107687",
+  "name": "Winnebago Industries",
+  "description": "manufacturer of recreational vehicles, powerboats and pontoon boats based in Eden Prairie, Minnesota",
+  "website": "https://winnebagoind.com/",
+  "isin": "US9746371007",
+  "inception": "1958-02-12",
+  "employees": null,
+  "industry": "automotive industry",
+  "headquarters": "Eden Prairie",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "motorhome"
+    },
+    {
+      "name": "center console"
+    },
+    {
+      "name": "pontoon boat"
+    },
+    {
+      "name": "runabout"
+    }
+  ],
+  "countries": []
+}

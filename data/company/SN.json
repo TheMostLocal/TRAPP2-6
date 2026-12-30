@@ -1,0 +1,13 @@
+{
+  "ticker": "SN",
+  "fetchedAt": "2026-12-30T22:54:11.627898Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q502509",
+    "name": "Smith & Nephew",
+    "how": "listing",
+    "why": "another name ('Smith & Nephew' for 'SharkNinja, Inc.')"
+  }
+}

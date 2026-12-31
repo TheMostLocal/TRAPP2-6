@@ -73,7 +73,7 @@
       "spy_pe": 22.16,
       "earnings_yield": 0.0451,
       "real_10y": 0.0134,
-      "fed_model_spread": 0.0318
+      "fed_model_spread": 0.0317
     },
     "trend": {
       "spy_price": 729.61,
@@ -100,6 +100,6 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-31T18:12:35+00:00",
+  "computed_at": "2026-12-31T18:27:34+00:00",
   "inputs_complete": true
 }

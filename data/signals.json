@@ -1,6 +1,6 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-31T16:57:34.330188Z",
+  "updatedAt": "2026-12-31T17:12:34.665399Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
@@ -34,11 +34,11 @@
       }
     },
     "valuation": {
-      "raw": -0.1361912741997267,
+      "raw": -0.13551724712533597,
       "confidence": 0.85,
       "tier": "LIVE",
       "note": {
-        "spy_pe": 22.2,
+        "spy_pe": 22.19,
         "earnings_yield": 0.0451,
         "real_10y": 0.0134,
         "fed_model_spread": 0.0317
@@ -78,13 +78,13 @@
       }
     },
     "crypto": {
-      "raw": -0.38909702000823104,
+      "raw": -0.38970895703774683,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "btc_30d_return": -0.161,
-        "btc_pct_from_50dma": -0.0753,
-        "eth_30d_return": -0.0411,
+        "btc_30d_return": -0.1612,
+        "btc_pct_from_50dma": -0.0755,
+        "eth_30d_return": -0.0412,
         "n_components": 3
       }
     }

@@ -1,0 +1,26 @@
+{
+  "ticker": "PAYX",
+  "qid": "Q946080",
+  "fetchedAt": "2027-01-01T16:55:08.655317Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000723531",
+  "name": "Paychex",
+  "description": "American company",
+  "website": "http://www.paychex.com/",
+  "isin": "US7043261079",
+  "inception": "1971-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Rochester",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Tom Golisano"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

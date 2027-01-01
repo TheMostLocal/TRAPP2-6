@@ -1,0 +1,27 @@
+{
+  "ticker": "SOUN",
+  "qid": "Q7564622",
+  "fetchedAt": "2027-01-01T16:57:33.634799Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001840856",
+  "name": "SoundHound",
+  "description": "American audio recognition and cognition company",
+  "website": "https://www.soundhound.com",
+  "isin": "US8361001071",
+  "inception": "2005-09-01",
+  "employees": null,
+  "industry": "software industry",
+  "headquarters": "Santa Clara",
+  "executives": [
+    {
+      "name": "Keyvan Mohajer",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

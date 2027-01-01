@@ -1,0 +1,13 @@
+{
+  "ticker": "SIL",
+  "fetchedAt": "2027-01-01T16:56:55.083305Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q96112741",
+    "name": "Siddhartha Insurance Ltd.",
+    "how": "listing",
+    "why": "another name ('Siddhartha Insurance Ltd.' for 'Global X Silver Miners ETF')"
+  }
+}

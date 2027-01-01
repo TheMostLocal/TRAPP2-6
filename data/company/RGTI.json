@@ -1,0 +1,22 @@
+{
+  "ticker": "RGTI",
+  "qid": "Q38819634",
+  "fetchedAt": "2027-01-01T16:56:50.455247Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001838359",
+  "name": "Rigetti Computing",
+  "description": "American cloud quantum computing company",
+  "website": "http://rigetti.com/",
+  "isin": "US76655K1034",
+  "inception": "2013-01-01",
+  "employees": null,
+  "industry": "quantum computing industry",
+  "headquarters": "Berkeley",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

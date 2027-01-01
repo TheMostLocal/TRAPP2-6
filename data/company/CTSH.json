@@ -1,0 +1,37 @@
+{
+  "ticker": "CTSH",
+  "qid": "Q1107035",
+  "fetchedAt": "2027-01-01T16:55:32.279456Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001058290",
+  "name": "Cognizant Technology Solutions",
+  "description": "American multinational information technology",
+  "website": "https://www.cognizant.com",
+  "isin": "US1924461023",
+  "inception": "1994-01-01",
+  "employees": 266200,
+  "industry": "consulting industry",
+  "headquarters": "Teaneck",
+  "executives": [
+    {
+      "name": "Francisco D'Souza",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Lakshmi Narayanan"
+    },
+    {
+      "name": "Kumar Mahadeva"
+    },
+    {
+      "name": "Francisco D'Souza"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

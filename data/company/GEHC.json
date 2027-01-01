@@ -1,0 +1,27 @@
+{
+  "ticker": "GEHC",
+  "qid": "Q1152374",
+  "fetchedAt": "2027-01-01T16:55:13.349627Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001932393",
+  "name": "GE HealthCare",
+  "description": "American multinational medical technology company",
+  "website": "http://www.gehealthcare.com",
+  "isin": "US36266G1076",
+  "inception": "2004-01-01",
+  "employees": null,
+  "industry": "industrial manufacturing",
+  "headquarters": "Chicago",
+  "executives": [
+    {
+      "name": "Kieran Murphy",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

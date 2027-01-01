@@ -1,0 +1,26 @@
+{
+  "ticker": "FIVE",
+  "qid": "Q5455836",
+  "fetchedAt": "2027-01-01T16:56:12.843046Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001177609",
+  "name": "Five Below",
+  "description": "American publicly held chain of discount store",
+  "website": "https://www.fivebelow.com/",
+  "isin": "US33829M1018",
+  "inception": "2002-01-01",
+  "employees": null,
+  "industry": "discount store",
+  "headquarters": "Philadelphia",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

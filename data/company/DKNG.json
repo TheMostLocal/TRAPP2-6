@@ -1,0 +1,29 @@
+{
+  "ticker": "DKNG",
+  "qid": "Q21189310",
+  "fetchedAt": "2027-01-01T16:56:15.488783Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001883685",
+  "name": "DraftKings",
+  "description": "daily fantasy sports content provider",
+  "website": "https://www.draftkings.com",
+  "isin": "US26142V1052",
+  "inception": "2011-12-31",
+  "employees": null,
+  "industry": "fantasy sports video game",
+  "headquarters": "Boston",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Paul Liberman"
+    },
+    {
+      "name": "Jason Robins"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

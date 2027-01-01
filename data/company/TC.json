@@ -1,0 +1,13 @@
+{
+  "ticker": "TC",
+  "fetchedAt": "2027-01-01T16:58:47.651466Z",
+  "source": "wikidata",
+  "_noEntity": true,
+  "name": null,
+  "_rejected": {
+    "qid": "Q7795716",
+    "name": "Thompson Creek Metals",
+    "how": "listing",
+    "why": "another name ('Thompson Creek Metals' for 'Token Cat Limited')"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "ticker": "CBRL",
+  "qid": "Q4492609",
+  "fetchedAt": "2027-01-01T16:57:21.956265Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001067294",
+  "name": "Cracker Barrel",
+  "description": "American restaurant chain",
+  "website": "https://www.crackerbarrel.com",
+  "isin": "US22410J1060",
+  "inception": "1969-09-19",
+  "employees": null,
+  "industry": "gastronomy",
+  "headquarters": "Lebanon",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Dan Evins"
+    }
+  ],
+  "products": [
+    {
+      "name": "cuisine of the Southern United States"
+    }
+  ],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}

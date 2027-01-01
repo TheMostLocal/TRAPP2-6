@@ -1,0 +1,26 @@
+{
+  "ticker": "ROIV",
+  "qid": "Q53308720",
+  "fetchedAt": "2027-01-01T16:55:24.245858Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001635088",
+  "name": "Roivant",
+  "description": "American pharmaceuticals company",
+  "website": "http://roivant.com/",
+  "isin": "BMG762791017",
+  "inception": "2014-01-01",
+  "employees": null,
+  "industry": "pharmaceutical industry",
+  "headquarters": "Hamilton",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Vivek Ramaswamy"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

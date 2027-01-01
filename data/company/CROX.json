@@ -1,0 +1,35 @@
+{
+  "ticker": "CROX",
+  "qid": "Q926699",
+  "fetchedAt": "2027-01-01T16:56:23.003141Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001334036",
+  "name": "Crocs, Inc.",
+  "description": "American shoe company",
+  "website": "https://www.crocs.com",
+  "isin": "US2270461096",
+  "inception": "2002-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "Longmont",
+  "executives": [
+    {
+      "name": "Andrew Rees",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "shoe"
+    }
+  ],
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
+}

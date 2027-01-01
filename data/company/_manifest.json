@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:58:43.451398Z",
+  "generatedAt": "2027-01-01T16:58:49.393006Z",
   "source": "wikidata",
   "tickers": {
     "ABEV": {
@@ -2561,6 +2561,321 @@
       "ok": true,
       "msg": "QID=Q8069865 by listing, 0 execs, 0 board, 0 products",
       "fetchedAt": "2026-12-30T22:58:41.600435Z"
+    },
+    "ACEL": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:54:34.864764Z"
+    },
+    "ADCT": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:54:37.297452Z"
+    },
+    "AKA": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:54:39.799752Z"
+    },
+    "AKO-A": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:54:42.991506Z"
+    },
+    "ALH": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:54:45.627391Z"
+    },
+    "APP": {
+      "ok": true,
+      "msg": "QID=Q27150212 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:54:47.602598Z"
+    },
+    "ISRG": {
+      "ok": true,
+      "msg": "QID=Q2743863 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T16:54:49.579376Z"
+    },
+    "WDC": {
+      "ok": true,
+      "msg": "QID=Q738770 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T16:54:51.487517Z"
+    },
+    "ADP": {
+      "ok": true,
+      "msg": "QID=Q489080 by cik, 1 execs, 0 board, 6 products",
+      "fetchedAt": "2027-01-01T16:54:54.114004Z"
+    },
+    "SGOV": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:54:57.488424Z"
+    },
+    "SNPS": {
+      "ok": true,
+      "msg": "QID=Q2303478 by cik, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:54:59.614927Z"
+    },
+    "SMH": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:55:02.311675Z"
+    },
+    "LITE": {
+      "ok": true,
+      "msg": "QID=Q30272341 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:55:06.295699Z"
+    },
+    "PAYX": {
+      "ok": true,
+      "msg": "QID=Q946080 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:55:08.655644Z"
+    },
+    "VOD": {
+      "ok": true,
+      "msg": "QID=Q122141 by listing, 2 execs, 0 board, 2 products",
+      "fetchedAt": "2027-01-01T16:55:11.339337Z"
+    },
+    "GEHC": {
+      "ok": true,
+      "msg": "QID=Q1152374 by listing, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:55:13.349952Z"
+    },
+    "ERIC": {
+      "ok": true,
+      "msg": "QID=Q52618 by cik, 1 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T16:55:16.525165Z"
+    },
+    "ALAB": {
+      "ok": true,
+      "msg": "QID=Q125028873 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:55:18.696759Z"
+    },
+    "FLEX": {
+      "ok": true,
+      "msg": "QID=Q1140680 by cik, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:55:21.838172Z"
+    },
+    "ROIV": {
+      "ok": true,
+      "msg": "QID=Q53308720 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:55:24.246159Z"
+    },
+    "CRWV": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:55:28.105745Z"
+    },
+    "CBRS": {
+      "ok": true,
+      "msg": "QID=Q66604886 by listing, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T16:55:30.290115Z"
+    },
+    "CTSH": {
+      "ok": true,
+      "msg": "QID=Q1107035 by cik, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:55:32.279789Z"
+    },
+    "NBIS": {
+      "ok": true,
+      "msg": "QID=Q47120756 by cik, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:55:34.514607Z"
+    },
+    "LSCC": {
+      "ok": true,
+      "msg": "QID=Q747207 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T16:55:36.618989Z"
+    },
+    "SMCI": {
+      "ok": true,
+      "msg": "QID=Q1817174 by listing, 0 execs, 0 board, 4 products",
+      "fetchedAt": "2027-01-01T16:55:39.216852Z"
+    },
+    "SAIL": {
+      "ok": false,
+      "msg": "QID Q1371239 (Steel Authority of India Limited, by listing) is not this company - another name ('Steel Authority of India Limited' for 'SailPoint, Inc.')",
+      "fetchedAt": "2027-01-01T16:55:47.447088Z"
+    },
+    "BTSG": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:55:52.997814Z"
+    },
+    "ENSG": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:55:58.795623Z"
+    },
+    "LKNCY": {
+      "ok": true,
+      "msg": "QID=Q56811344 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:06.552823Z"
+    },
+    "PODD": {
+      "ok": true,
+      "msg": "QID=Q104480795 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:08.423412Z"
+    },
+    "SANM": {
+      "ok": true,
+      "msg": "QID=Q426583 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:10.703668Z"
+    },
+    "FIVE": {
+      "ok": true,
+      "msg": "QID=Q5455836 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:12.843359Z"
+    },
+    "DKNG": {
+      "ok": true,
+      "msg": "QID=Q21189310 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:15.489092Z"
+    },
+    "KNSA": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:56:18.582624Z"
+    },
+    "AVT": {
+      "ok": true,
+      "msg": "QID=Q4829076 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:20.649191Z"
+    },
+    "CROX": {
+      "ok": true,
+      "msg": "QID=Q926699 by cik, 1 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T16:56:23.003482Z"
+    },
+    "OLLI": {
+      "ok": true,
+      "msg": "QID=Q7088304 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:25.445372Z"
+    },
+    "JMKE": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:56:31.053912Z"
+    },
+    "VSNT": {
+      "ok": true,
+      "msg": "QID=Q135832869 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:33.451448Z"
+    },
+    "SIMO": {
+      "ok": true,
+      "msg": "QID=Q11074158 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:35.626436Z"
+    },
+    "ADPT": {
+      "ok": true,
+      "msg": "QID=Q30283420 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:37.635912Z"
+    },
+    "MMSI": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:56:42.057953Z"
+    },
+    "COPX": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:56:44.501957Z"
+    },
+    "AVPT": {
+      "ok": true,
+      "msg": "QID=Q4827929 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:46.395642Z"
+    },
+    "SGRY": {
+      "ok": true,
+      "msg": "QID=Q124668353 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:48.572341Z"
+    },
+    "RGTI": {
+      "ok": true,
+      "msg": "QID=Q38819634 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:50.455546Z"
+    },
+    "SIL": {
+      "ok": false,
+      "msg": "QID Q96112741 (Siddhartha Insurance Ltd., by listing) is not this company - another name ('Siddhartha Insurance Ltd.' for 'Global X Silver Miners ETF')",
+      "fetchedAt": "2027-01-01T16:56:55.083559Z"
+    },
+    "APLD": {
+      "ok": true,
+      "msg": "QID=Q140561980 by search, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:56:59.834084Z"
+    },
+    "ONDS": {
+      "ok": true,
+      "msg": "QID=Q138816278 by listing, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:57:01.814189Z"
+    },
+    "WEN": {
+      "ok": true,
+      "msg": "QID=Q2559267 by listing, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T16:57:04.080207Z"
+    },
+    "ETON": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:57:20.106910Z"
+    },
+    "CBRL": {
+      "ok": true,
+      "msg": "QID=Q4492609 by cik, 0 execs, 0 board, 1 products",
+      "fetchedAt": "2027-01-01T16:57:21.956569Z"
+    },
+    "EYE": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:57:26.007334Z"
+    },
+    "SOUN": {
+      "ok": true,
+      "msg": "QID=Q7564622 by listing, 1 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:57:33.635144Z"
+    },
+    "QUBT": {
+      "ok": true,
+      "msg": "QID=Q111450292 by search, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:58:05.696199Z"
+    },
+    "AVO": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:58:09.274253Z"
+    },
+    "SIFY": {
+      "ok": true,
+      "msg": "QID=Q4111575 by search, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:58:16.707740Z"
+    },
+    "BNO": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:58:20.162041Z"
+    },
+    "IQ": {
+      "ok": true,
+      "msg": "QID=Q15913890 by cik, 0 execs, 0 board, 0 products",
+      "fetchedAt": "2027-01-01T16:58:39.605989Z"
+    },
+    "ACIU": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:58:43.249477Z"
+    },
+    "LCO": {
+      "ok": false,
+      "msg": "no Wikidata QID found",
+      "fetchedAt": "2027-01-01T16:58:45.688074Z"
+    },
+    "TC": {
+      "ok": false,
+      "msg": "QID Q7795716 (Thompson Creek Metals, by listing) is not this company - another name ('Thompson Creek Metals' for 'Token Cat Limited')",
+      "fetchedAt": "2027-01-01T16:58:47.651742Z"
     }
   }
 }

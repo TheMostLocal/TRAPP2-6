@@ -1,0 +1,27 @@
+{
+  "ticker": "NBIS",
+  "qid": "Q47120756",
+  "fetchedAt": "2027-01-01T16:55:34.514286Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001513845",
+  "name": "Nebius Group",
+  "description": "Dutch company developing a portfolio of AI-related technology assets",
+  "website": "https://nebius.group/",
+  "isin": "NL0009805522",
+  "inception": "2004-01-01",
+  "employees": 1371,
+  "industry": "information technology industry",
+  "headquarters": "Amsterdam",
+  "executives": [
+    {
+      "name": "Arkady Volozh",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

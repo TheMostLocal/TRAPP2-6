@@ -1,0 +1,26 @@
+{
+  "ticker": "WEN",
+  "qid": "Q2559267",
+  "fetchedAt": "2027-01-01T16:57:04.079923Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000030697",
+  "name": "Wendy's Company",
+  "description": "American restaurant company",
+  "website": "https://www.wendys.com/",
+  "isin": "US95058W1009",
+  "inception": "1890-01-01",
+  "employees": null,
+  "industry": "restaurant",
+  "headquarters": "Sandy Springs",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "fast food"
+    }
+  ],
+  "countries": []
+}

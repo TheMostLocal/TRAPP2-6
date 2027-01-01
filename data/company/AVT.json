@@ -1,0 +1,26 @@
+{
+  "ticker": "AVT",
+  "qid": "Q4829076",
+  "fetchedAt": "2027-01-01T16:56:20.648883Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000008858",
+  "name": "Avnet",
+  "description": "business-to-business technology distributor headquartered in Phoenix, Arizona",
+  "website": "https://www.avnet.com/",
+  "isin": "US0538071038",
+  "inception": "1921-01-01",
+  "employees": null,
+  "industry": "electronics",
+  "headquarters": "Phoenix",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Charles Avnet"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

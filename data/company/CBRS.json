@@ -1,0 +1,26 @@
+{
+  "ticker": "CBRS",
+  "qid": "Q66604886",
+  "fetchedAt": "2027-01-01T16:55:30.289857Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0002021728",
+  "name": "Cerebras",
+  "description": "business",
+  "website": "https://www.cerebras.ai/",
+  "isin": "US15675D1037",
+  "inception": "2016-01-01",
+  "employees": null,
+  "industry": "semiconductor industry",
+  "headquarters": "San Francisco",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "computer hardware"
+    }
+  ],
+  "countries": []
+}

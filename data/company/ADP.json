@@ -1,0 +1,117 @@
+{
+  "ticker": "ADP",
+  "qid": "Q489080",
+  "fetchedAt": "2027-01-01T16:54:54.113621Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000008670",
+  "name": "ADP",
+  "description": "American human resources management company",
+  "website": "http://www.adp.com/",
+  "isin": "US0530151036",
+  "inception": "1949-01-01",
+  "employees": null,
+  "industry": "accounting services",
+  "headquarters": "Roseland",
+  "executives": [
+    {
+      "name": "Maria Black",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Henry Taub"
+    }
+  ],
+  "products": [
+    {
+      "name": "software as a service"
+    },
+    {
+      "name": "accounting software"
+    },
+    {
+      "name": "database management system"
+    },
+    {
+      "name": "relational database management system"
+    },
+    {
+      "name": "software"
+    },
+    {
+      "name": "enterprise resource planning"
+    }
+  ],
+  "countries": [
+    {
+      "name": "Hong Kong"
+    },
+    {
+      "name": "Peru"
+    },
+    {
+      "name": "Philippines"
+    },
+    {
+      "name": "Argentina"
+    },
+    {
+      "name": "India"
+    },
+    {
+      "name": "Australia"
+    },
+    {
+      "name": "Germany"
+    },
+    {
+      "name": "United Kingdom"
+    },
+    {
+      "name": "Singapore"
+    },
+    {
+      "name": "Chile"
+    },
+    {
+      "name": "Brazil"
+    },
+    {
+      "name": "Switzerland"
+    },
+    {
+      "name": "United States"
+    },
+    {
+      "name": "South Africa"
+    },
+    {
+      "name": "France"
+    },
+    {
+      "name": "Netherlands"
+    },
+    {
+      "name": "People's Republic of China"
+    },
+    {
+      "name": "Poland"
+    },
+    {
+      "name": "Italy"
+    },
+    {
+      "name": "Spain"
+    },
+    {
+      "name": "Japan"
+    },
+    {
+      "name": "Canada"
+    }
+  ]
+}

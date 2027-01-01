@@ -1,0 +1,26 @@
+{
+  "ticker": "SANM",
+  "qid": "Q426583",
+  "fetchedAt": "2027-01-01T16:56:10.703354Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000897723",
+  "name": "Sanmina Corporation",
+  "description": "American company",
+  "website": "http://www.sanmina.com",
+  "isin": "US8009072062",
+  "inception": "1980-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "San Jose",
+  "executives": [],
+  "board": [],
+  "founders": [
+    {
+      "name": "Milan Mandari\u0107"
+    }
+  ],
+  "products": [],
+  "countries": []
+}

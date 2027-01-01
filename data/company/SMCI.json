@@ -1,0 +1,35 @@
+{
+  "ticker": "SMCI",
+  "qid": "Q1817174",
+  "fetchedAt": "2027-01-01T16:55:39.216572Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001375365",
+  "name": "Supermicro",
+  "description": "American manufacturer of computer servers and enterprise equipment",
+  "website": "https://www.supermicro.com/",
+  "isin": "US86800U1043",
+  "inception": "1993-01-01",
+  "employees": null,
+  "industry": "computer hardware industry",
+  "headquarters": "San Jose",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "software"
+    },
+    {
+      "name": "computer case"
+    },
+    {
+      "name": "computer hardware"
+    },
+    {
+      "name": "server computer"
+    }
+  ],
+  "countries": []
+}

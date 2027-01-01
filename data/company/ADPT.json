@@ -1,0 +1,22 @@
+{
+  "ticker": "ADPT",
+  "qid": "Q30283420",
+  "fetchedAt": "2027-01-01T16:56:37.635648Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0001478320",
+  "name": "Adaptive Biotechnologies",
+  "description": "company in Seattle, United States",
+  "website": "http://www.adaptivebiotech.com/",
+  "isin": "US00650F1093",
+  "inception": "2009-01-01",
+  "employees": null,
+  "industry": "biotechnology industry",
+  "headquarters": "Seattle",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": []
+}

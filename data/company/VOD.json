@@ -1,0 +1,45 @@
+{
+  "ticker": "VOD",
+  "qid": "Q122141",
+  "fetchedAt": "2027-01-01T16:55:11.339026Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0000839923",
+  "name": "Vodafone",
+  "description": "British multinational telecommunications company",
+  "website": "https://www.vodafone.com/",
+  "isin": "GB00BH4HKS39",
+  "inception": "1984-07-17",
+  "employees": 96506,
+  "industry": "telecommunications industry",
+  "headquarters": "Newbury",
+  "executives": [
+    {
+      "name": "Nick Read",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Jean-Fran\u00e7ois van Boxmeer",
+      "role": "Chairperson"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Ernest Harrison"
+    },
+    {
+      "name": "Gerry Whent"
+    }
+  ],
+  "products": [
+    {
+      "name": "mobile telephony"
+    },
+    {
+      "name": "landline telephone"
+    }
+  ],
+  "countries": []
+}

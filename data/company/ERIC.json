@@ -1,0 +1,35 @@
+{
+  "ticker": "ERIC",
+  "qid": "Q52618",
+  "fetchedAt": "2027-01-01T16:55:16.524867Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000717826",
+  "name": "Ericsson",
+  "description": "Swedish provider of communications technology and services",
+  "website": "https://www.ericsson.com/",
+  "isin": "SE0000108649",
+  "inception": "1876-01-01",
+  "employees": 101322,
+  "industry": "information and communications technology",
+  "headquarters": "Stockholm",
+  "executives": [
+    {
+      "name": "B\u00f6rje Ekholm",
+      "role": "Chief Executive Officer"
+    }
+  ],
+  "board": [],
+  "founders": [
+    {
+      "name": "Lars Magnus Ericsson"
+    }
+  ],
+  "products": [
+    {
+      "name": "networking hardware"
+    }
+  ],
+  "countries": []
+}

@@ -1,0 +1,26 @@
+{
+  "ticker": "LSCC",
+  "qid": "Q747207",
+  "fetchedAt": "2027-01-01T16:55:36.618717Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000855658",
+  "name": "Lattice Semiconductor",
+  "description": "electronics company",
+  "website": "https://www.latticesemi.com/",
+  "isin": "US5184151042",
+  "inception": "1983-01-01",
+  "employees": null,
+  "industry": "semiconductor industry",
+  "headquarters": "Hillsboro",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "programmable logic device"
+    }
+  ],
+  "countries": []
+}

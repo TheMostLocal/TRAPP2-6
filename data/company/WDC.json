@@ -1,0 +1,26 @@
+{
+  "ticker": "WDC",
+  "qid": "Q738770",
+  "fetchedAt": "2027-01-01T16:54:51.487226Z",
+  "source": "wikidata",
+  "matchedBy": "cik",
+  "officers": "current",
+  "cik": "0000106040",
+  "name": "Western Digital",
+  "description": "American computer storage corporation",
+  "website": "https://www.westerndigital.com",
+  "isin": "US9581021055",
+  "inception": "1970-01-01",
+  "employees": 76449,
+  "industry": "computer storage media",
+  "headquarters": "San Jose",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [
+    {
+      "name": "hard disk drive platter"
+    }
+  ],
+  "countries": []
+}

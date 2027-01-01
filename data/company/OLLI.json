@@ -1,0 +1,26 @@
+{
+  "ticker": "OLLI",
+  "qid": "Q7088304",
+  "fetchedAt": "2027-01-01T16:56:25.445055Z",
+  "source": "wikidata",
+  "matchedBy": "listing",
+  "officers": "current",
+  "cik": "0001639300",
+  "name": "Ollie's Bargain Outlet",
+  "description": "American retail store chain",
+  "website": "https://www.ollies.com/",
+  "isin": "US6811161099",
+  "inception": "1982-01-01",
+  "employees": null,
+  "industry": "retail",
+  "headquarters": "Harrisburg",
+  "executives": [],
+  "board": [],
+  "founders": [],
+  "products": [],
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
+}
